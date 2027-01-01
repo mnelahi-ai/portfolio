@@ -2,7 +2,7 @@
 
 **Live site: https://mnelahi-ai.github.io/portfolio/**
 
-Marine and offshore electrical engineer, Singapore. Sixteen years in LV/MV/HV power
+Marine and offshore electrical engineer, Singapore. Seventeen years in LV/MV/HV power
 systems for vessel newbuilds, offshore assets and offshore-wind applications, now
 working on hybrid-electric vessel power and on the digitalisation of class-compliant
 electrical design.
@@ -23,18 +23,18 @@ Class work under ABS, Bureau Veritas, Lloyd's Register and DNV.
 
 ## Documents
 
-- [Marine & Offshore CV](assets/Mashuk_Elahi_Resume_Marine_Offshore_rev7.pdf) — the primary CV
+- [Marine & Offshore CV](assets/Mashuk_Elahi_CV_Marine_Offshore.pdf) — the primary CV
 - [Research CV](assets/Mashuk_Elahi_Resume_Research_rev5.pdf) — for research places and supervisors
 - [Research concept note](assets/Mashuk_Elahi_Research_Concept_Note_rev3.pdf) — provenance-checked generation of class-compliant marine electrical deliverables
-- [Critical Facilities CV](assets/Mashuk_Elahi_Resume_Critical_Facilities_rev4.pdf)
-- [Europass CV](assets/Mashuk_Elahi_Resume_Europass_rev4.pdf)
+- [Critical Facilities CV](assets/Mashuk_Elahi_CV_Data_Centre.pdf)
+- [Europass CV](assets/Mashuk_Elahi_CV_Europass.pdf)
 
 ## Current work
 
 Delivering the hybrid-power architecture for a 42 m fast crew boat newbuild: a
 three-generator 450 ekW prime-power system that took first-pass approval from four
 independent certification bodies, and a 72 kWh lithium-ion BESS with BMS and DC/DC
-inverters that cuts fuel draw by up to 50% at low load.
+converters that cuts fuel draw by up to 50% at low load.
 
 Alongside it, an engineering digitalisation toolchain in daily production use on the
 same vessel. Every deliverable — a 1,300-cable schedule, a 40-drawing controlled set,

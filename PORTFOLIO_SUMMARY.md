@@ -284,7 +284,7 @@ python folder_organiser.py --folder "C:\Users\m_nel\Desktop\Marine_Projects\H675
 
 **Sections:**
 - Hero — Professional identity
-- About — 16+ years marine electrical engineering
+- About — 17 years marine electrical engineering
 - Achievements — Fuel burn reduction, IEC 61850 conformity
 - Experience — Strategic Marine, Exyte, Phoenix Mecano, Keppel FELS
 - Projects — H643-H644 hybrid, offshore wind substation, FPSO
